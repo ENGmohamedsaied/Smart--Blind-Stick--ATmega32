@@ -1,0 +1,56 @@
+# ---------------------------------------------------------------
+# AVR / avr-gcc build output
+# ---------------------------------------------------------------
+build/
+*.o
+*.obj
+*.elf
+*.map
+*.lss
+*.sym
+*.d
+*.lst
+*.eep
+
+# NOTE: *.hex is NOT ignored on purpose. The prebuilt
+# hex/Ultrasonic_Buzzer.hex is shipped with the repository so
+# anyone can flash the board without installing a toolchain.
+
+# ---------------------------------------------------------------
+# Atmel Studio / Visual Studio
+# ---------------------------------------------------------------
+Debug/
+Release/
+*.atsln
+*.cproj
+*.cproj.user
+*.componentinfo.xml
+.vs/
+*.suo
+*.user
+*.sdf
+*.opensdf
+*.log
+*.db
+ipch/
+
+# ---------------------------------------------------------------
+# Debugger / simulator output
+# ---------------------------------------------------------------
+*.axf
+*.dmp
+*.uvguix.*
+*.uvoptx
+
+# ---------------------------------------------------------------
+# Windows / macOS junk
+# ---------------------------------------------------------------
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---------------------------------------------------------------
+# Editors
+# ---------------------------------------------------------------
+.vscode/
+*.swp
