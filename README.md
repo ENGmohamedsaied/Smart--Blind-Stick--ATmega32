@@ -185,6 +185,13 @@ Working prototype, built as a university microcontroller course project.
 Higher Technological Institute, Department of Communications and Electronics
 Engineering, 2026.
 
+
+## Download the firmware
+
+A prebuilt .hex is available in [Releases](../../releases). Flash it with ProgISP and USBasp, or build it yourself from src/main.c (see above).
+
+
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
